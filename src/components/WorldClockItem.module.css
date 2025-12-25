@@ -1,0 +1,55 @@
+.clockCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background-color: #f1f3f5;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  margin-bottom: 0.75rem;
+}
+
+.clockInfo {
+  color: #212529;
+}
+
+.cityName {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.timeDisplay {
+  font-size: 1.25rem;
+  font-family: "SF Mono", Monaco, Consolas, "Courier New", monospace;
+  margin: 0.25rem 0;
+}
+
+.timezoneOffset {
+  font-size: 0.875rem;
+  color: #495057;
+}
+
+.removeButton {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #dc3545;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.removeButton:hover {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #c82333;
+}
+
+.removeButton:focus {
+  outline: 2px solid #e9969f;
+  outline-offset: 2px;
+}

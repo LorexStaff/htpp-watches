@@ -1,0 +1,22 @@
+.world-clocks-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.world-clocks-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #212529;
+}
+
+.clock-examples {
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.clock-examples strong {
+  color: #212529;
+}
